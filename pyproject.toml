@@ -43,8 +43,8 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2"
-Issues = "https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2/issues"
+Repository = "https://github.com/jace-e-roman/HemoDyn-Ai-v2"
+Issues = "https://github.com/jace-e-roman/HemoDyn-Ai-v2/issues"
 Archive = "https://doi.org/10.5281/zenodo.24612715"
 
 [tool.setuptools.packages.find]

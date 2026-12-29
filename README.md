@@ -126,7 +126,7 @@ X_train, y_train, u_train, X_test, y_test, u_test = get_geometry_holdout_split(
 ### 1. Installation
 
 ```bash
-git clone https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2.git
+git clone https://github.com/jace-e-roman/HemoDyn-Ai-v2.git
 cd HemoDyn-Ai-v2
 
 python3 -m venv .venv
@@ -187,7 +187,7 @@ The manuscript PDF is [`manuscripts/Paper_1_HemoDyn_AI.pdf`](manuscripts/Paper_1
 - **Jace E. Roman**
 - Temple University, Philadelphia, PA, USA
 - Contact: [jace@qevora.dev](mailto:jace@qevora.dev), [jace.roman@temple.edu](mailto:jace.roman@temple.edu)
-- GitHub: [@z5rcnws7bz-eng](https://github.com/z5rcnws7bz-eng)
+- GitHub: [@jace-e-roman](https://github.com/jace-e-roman)
 - Google Scholar: [Jace E. Roman](https://scholar.google.com/citations?user=FJ5T8KwAAAAJ)
 - ORCID: [0009-0005-9268-2049](https://orcid.org/0009-0005-9268-2049)
 
