@@ -5,7 +5,9 @@
 [![Tests](https://img.shields.io/badge/tests-6%2F6%20passing-brightgreen.svg)](tests/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24612715-blue.svg)](https://doi.org/10.5281/zenodo.24612715)
 
-**Production-grade scientific benchmark and Python package coupling Navier-Stokes finite element computational fluid dynamics (CFD) with physics-guided machine learning (PGML) surrogates for 3D arterial stenosis hemodynamics.**
+**Predicts 3D blood flow in narrowed arteries by teaching a machine-learning model to correct a simple physics formula. On an artery shape it had never seen, it cut velocity error by 25.8% against the formula alone and 40.8% against machine learning without physics.**
+
+A research benchmark and Python package built on SimVascular finite-element simulations. It is not a clinical tool.
 
 Developed by **Jace E. Roman** at **Temple University** (Philadelphia, PA).
 
@@ -14,7 +16,9 @@ Developed by **Jace E. Roman** at **Temple University** (Philadelphia, PA).
 ## Highlights
 
 - **Physics-Guided Residual Surrogate**: Rather than predicting velocity with unconstrained black-box regression, HemoDyn-AI learns the physical discrepancy residual $\Delta u(\mathbf{x}) = u_{\text{CFD}}(\mathbf{x}) - u_{\text{physics}}(\mathbf{x})$ anchored to an analytical mass-conserving Poiseuille/continuity prior.
-- **71.4% Throat Error Reduction**: In the high-gradient stenosis constriction ($z \in [55, 65]\text{ mm}$), geometry-only ML exhibits $131.52\text{ mm/s}$ RMSE. Physics-guided ML cuts throat error to **$37.55\text{ mm/s}$ RMSE** ($23.66\text{ mm/s}$ MAE).
+- **25.8% Lower Error on an Unseen Artery**: On the held-out $50\%$ stenosis, velocity RMSE falls from $23.30\text{ mm/s}$ (physics formula alone) to **$17.29\text{ mm/s}$** (physics-guided ML). Geometry-only ML does worse than the formula, at $29.21\text{ mm/s}$.
+- **Hardest Region, the Throat** ($z \in [55, 65]\text{ mm}$): physics-guided ML reaches **$37.55\text{ mm/s}$ RMSE**, against $47.48\text{ mm/s}$ for the formula ($20.9\%$ lower) and $131.52\text{ mm/s}$ for geometry-only ML ($71.4\%$ lower).
+- **Known Limits**: on the $30\%$ holdout the formula alone is still better ($8.33$ vs. $16.51\text{ mm/s}$), and the model misses the small reverse-flow region.
 - **Cross-Geometry Holdout Generalization**: Evaluated on completely unseen $50\%$ moderate stenosis geometry ($43,804$ fluid nodes), achieving $R^2 = 0.9621$ ($17.29\text{ mm/s}$ RMSE) vs. $R^2 = 0.8919$ ($29.21\text{ mm/s}$) for standard ML.
 - **1-Click Interactive Walkthrough Notebooks**: Clean, reproducible Jupyter notebooks in [`notebooks/`](notebooks/) exploring CFD progression, training surrogates, and evaluating regional diagnostics.
 
@@ -34,7 +38,7 @@ flowchart LR
     C & D --> E["Physics Residual Formulation<br/>Δu = u_CFD - u_physics"]
     E --> F["HistGradientBoosting<br/>Residual Surrogate"]
     F --> G["Total Prediction<br/>u_pred = u_physics + Δu"]
-    G --> H["71.4% Throat Error Reduction<br/>R² = 0.9621 Holdout Generalization"]
+    G --> H["25.8% lower RMSE than the physics formula<br/>R² = 0.9621 Holdout Generalization"]
 ```
 
 ### 4-Case CFD Hemodynamic Progression Summary
@@ -50,7 +54,7 @@ flowchart LR
 
 ### 5-Zone Regional Error Decomposition (50% Stenosis Holdout)
 
-| Region | Axial Span ($z$) | Node Count | Physics Prior RMSE | Geometry ML RMSE | Physics-Guided ML RMSE | Error Reduction |
+| Region | Axial Span ($z$) | Node Count | Physics Prior RMSE | Geometry ML RMSE | Physics-Guided ML RMSE | Reduction vs. Geometry ML |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Upstream Inlet** | $0 - 50\text{ mm}$ | 19,656 | $2.36\text{ mm/s}$ | $0.88\text{ mm/s}$ | **$0.74\text{ mm/s}$** | $+15.6\%$ |
 | **Approach Zone** | $50 - 55\text{ mm}$ | 1,644 | $29.72\text{ mm/s}$ | $14.11\text{ mm/s}$ | **$13.13\text{ mm/s}$** | $+7.0\%$ |

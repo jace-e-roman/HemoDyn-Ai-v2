@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hemodyn-ai"
 version = "2.0.0"
-description = "HemoDyn-AI v2: Production-Grade Physics-Guided Machine Learning Surrogates for 3D Hemodynamics"
+description = "HemoDyn-AI v2: Physics-Guided Machine Learning Surrogates for 3D Hemodynamics"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
