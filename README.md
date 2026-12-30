@@ -2,7 +2,7 @@
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://img.shields.io/badge/tests-6%2F6%20passing-brightgreen.svg)](tests/)
+[![Tests](https://github.com/jace-e-roman/HemoDyn-Ai-v2/actions/workflows/tests.yml/badge.svg)](https://github.com/jace-e-roman/HemoDyn-Ai-v2/actions/workflows/tests.yml)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24612715-blue.svg)](https://doi.org/10.5281/zenodo.24612715)
 
 **Predicts 3D blood flow in narrowed arteries by teaching a machine-learning model to correct a simple physics formula. On an artery shape it had never seen, it cut velocity error by 25.8% against the formula alone and 40.8% against machine learning without physics.**
