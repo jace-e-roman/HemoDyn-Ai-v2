@@ -7,7 +7,7 @@ and extracts true systolic and diastolic CFD ground-truth metrics (peak
 velocity, transstenotic pressure drop, and peak surface WSS) for each case.
 
 Run with:
-  /Users/romano/miniforge3/envs/hemodyn-ai/bin/python extension_paper_2/scripts/extract_jena_flow.py
+  python extension_paper_2/scripts/extract_jena_flow.py
 """
 
 import csv

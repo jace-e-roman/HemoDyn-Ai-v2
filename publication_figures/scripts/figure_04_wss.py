@@ -4,7 +4,7 @@ Publication Figure 4: CFD-Derived Wall Shear Stress (2x2 Shared Log Scale)
 
 Independently re-renders Poster Figure 4 directly from the original
 SimVascular / svMultiPhysics simulation outputs in:
-  /Users/romano/Documents/HemoDyn-Ai/HemoDyn_CFD/MultiPhysics/
+  ~/Documents/HemoDyn-Ai/HemoDyn_CFD/MultiPhysics/
 
 Panel layout (consistent parallel-projection camera, white background,
 shared logarithmic WSS magnitude scale 0.05-30.0 Pa):
@@ -34,7 +34,7 @@ HERE = Path(__file__).resolve().parent
 EXPORTS = HERE.parent / "exports"
 EXPORTS.mkdir(parents=True, exist_ok=True)
 
-DEFAULT_CFD_ROOT = Path("/Users/romano/Documents/HemoDyn-Ai/HemoDyn_CFD/MultiPhysics")
+DEFAULT_CFD_ROOT = Path.home() / "Documents/HemoDyn-Ai/HemoDyn_CFD/MultiPhysics"
 
 WSS_LOG_MIN = 0.05
 WSS_LOG_MAX = 30.0

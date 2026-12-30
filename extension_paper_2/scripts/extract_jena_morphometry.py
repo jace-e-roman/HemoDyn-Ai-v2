@@ -13,7 +13,7 @@ NASCET-relevant anatomical parameters along the primary CCA -> ICA path:
   - ica_length_mm: total centerline arc length from CCA inlet to distal ICA
 
 Run with:
-  /Users/romano/miniforge3/envs/hemodyn-ai/bin/python extension_paper_2/scripts/extract_jena_morphometry.py
+  python extension_paper_2/scripts/extract_jena_morphometry.py
 """
 
 import csv

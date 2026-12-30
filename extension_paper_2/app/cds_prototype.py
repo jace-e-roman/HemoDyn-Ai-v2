@@ -14,7 +14,7 @@ outputs:
      Peak Throat WSS (Pa vs. 2.25 Pa VFI benchmark), and Resistive Index (RI)
 
 Run web UI:
-  /Users/romano/miniforge3/envs/qevora/bin/python extension_paper_2/app/cds_prototype.py
+  python extension_paper_2/app/cds_prototype.py
 """
 
 from __future__ import annotations

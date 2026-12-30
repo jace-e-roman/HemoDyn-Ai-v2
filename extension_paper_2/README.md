@@ -43,5 +43,5 @@ extension_paper_2/
 Run the Extension Paper 2 test suite using the `hemodyn-ai` conda environment:
 
 ```bash
-/Users/romano/miniforge3/envs/hemodyn-ai/bin/python -m pytest extension_paper_2/tests/ -v
+python -m pytest extension_paper_2/tests/ -v
 ```

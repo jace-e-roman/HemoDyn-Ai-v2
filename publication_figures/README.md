@@ -26,8 +26,8 @@ publication_figures/
 Run using the `hemodyn-ai` conda environment:
 
 ```bash
-/Users/romano/miniforge3/envs/hemodyn-ai/bin/python publication_figures/scripts/figure_01_workflow.py
-/Users/romano/miniforge3/envs/hemodyn-ai/bin/python publication_figures/scripts/figure_04_wss.py
+python publication_figures/scripts/figure_01_workflow.py
+python publication_figures/scripts/figure_04_wss.py
 ```
 
 ## Recommended Poster Acknowledgments Update
