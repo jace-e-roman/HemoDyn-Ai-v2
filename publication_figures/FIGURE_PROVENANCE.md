@@ -15,7 +15,7 @@
   - [`src/hemodyn/physics.py`](../src/hemodyn/physics.py) (`calculate_poiseuille_velocity`, $Q = 1244.07\text{ mm}^3/\text{s}$)
   - [`src/hemodyn/surrogate.py`](../src/hemodyn/surrogate.py) (`PhysicsGuidedSurrogate`: $\Delta u = u_{\text{CFD}} - u_P$)
   - `HemoDyn-Ai/scripts/test_hemodyn_geometry_holdout.py` (`HistGradientBoostingRegressor`, `max_iter=160`, `learning_rate=0.07`, `max_leaf_nodes=31`, `min_samples_leaf=40`, `l2_regularization=1.0`; train = Healthy + 30%, held-out test = 50% with `43,804` nodes)
-  - [`poster_figures_clean/export_poster_figures.py`](../poster_figures_clean/export_poster_figures.py) (Physics baseline RMSE `23.30 mm/s`, Geometry-only ML `29.21 mm/s`, Physics-guided ML `17.31 mm/s`, `-25.7%` RMSE reduction; `0/218` reverse-flow nodes captured).
+  - [`poster_figures/export_poster_figures.py`](../poster_figures/export_poster_figures.py) (Physics baseline RMSE `23.30 mm/s`, Geometry-only ML `29.21 mm/s`, Physics-guided ML `17.31 mm/s`, `-25.7%` RMSE reduction; `0/218` reverse-flow nodes captured).
 - **Exports:** `figure_01.svg`, `figure_01.pdf`, `figure_01.png` (`600 DPI`), `figure_01.tiff` (`600 DPI`, LZW).
 
 ---
