@@ -19,18 +19,24 @@
 
 \journal{Computers in Biology and Medicine}
 
+% ORCID link after the author name. Elsevier repeats the name beside each email, so it is off in the footnotes.
+\newcommand{\orcidicon}{\hspace{2.5pt}\href{https://orcid.org/0009-0005-9268-2049}{\raisebox{0.25ex}{\includegraphics[height=1.65ex]{orcid_icon.pdf}}}}
+\DeclareRobustCommand{\orcidmark}{\orcidicon}
+\pretocmd{\printFirstPageNotes}{\let\orcidicon\relax}{}{}
+% One affiliation, so no superscript letter in front of it.
+\renewcommand{\theaffn}{}
 \begin{document}
 
 \begin{frontmatter}
 
 \title{HemoDyn-AI: Physics-Guided Residual Machine Learning Surrogates for 3D Hemodynamics in Constricted Arterial Geometries}
 
-\author[temple]{Jace E. Roman\corref{cor1}}
+\author{Jace E. Roman\orcidmark\corref{cor1}}
 \ead{jace@qevora.dev}
 \ead{jace.roman@temple.edu}
 \cortext[cor1]{Corresponding author.}
 
-\affiliation[temple]{organization={Temple University College of Public Health},
+\affiliation{organization={Temple University College of Public Health},
             city={Philadelphia},
             state={PA},
             country={USA}}
